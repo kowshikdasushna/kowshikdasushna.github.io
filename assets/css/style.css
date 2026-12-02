@@ -720,3 +720,38 @@ main {
 .refs .ref__name { font-weight:600; font-size:0.97rem; }
 .refs .ref__role { color:var(--ink-muted); font-size:0.9rem; margin:0.15rem 0; }
 .refs .ref__contact { font-family:var(--font-mono); font-size:0.8rem; color:var(--ink-muted); }
+
+
+
+.score-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.9rem;
+}
+.score-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 90px;
+  padding: 0.8rem 1.2rem;
+  border: 1px solid #d0d0d0;
+  border-radius: 8px;
+}
+.score-label {
+  font-family: "Inter", sans-serif;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #666;
+}
+.score-value {
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 1.4rem;
+  font-weight: 500;
+  margin-top: 0.3rem;
+}
+.score-box--overall {
+  border-color: #1F5F5B;
+  border-width: 2px;
+}
